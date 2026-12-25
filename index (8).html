@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قهوة الناصية | كافيه ومطعم في الزقازيق</title>
+<meta name="description" content="قهوة الناصية - كافيه ومطعم في الزقازيق. قهوة طازة، فطار بلدي، حلويات بيتي، وأماكن للقعدة والشغل. اطلب على واتساب.">
+<meta name="theme-color" content="#1E1410">
+<meta property="og:type" content="website">
+<meta property="og:title" content="قهوة الناصية | كافيه ومطعم في الزقازيق">
+<meta property="og:description" content="قهوة طازة، فطار بلدي، وحلويات بيتي. تعالى اقعد معانا في الناصية.">
+<meta property="og:image" content="https://omarashrafsallam81-ship-it.github.io/cafe-demo/img-hero.webp">
+<link rel="preload" href="font-tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font-lemonada-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img-hero.webp" as="image">
+<style>
+@font-face{font-family:'Tajawal';src:url('font-tajawal-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tajawal';src:url('font-tajawal-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Lemonada';src:url('font-lemonada-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+
+:root{
+  --ink:#1E1410; --ink-2:#3B2A20; --cream:#FBF5EC; --cream-2:#F5EBDC;
+  --gold:#C9873F; --gold-2:#A96A2A; --gold-soft:#E7C08C; --muted:#7C6A5C;
+  --line:#E4D6C4; --white:#fff;
+  --shadow:0 10px 30px rgba(30,20,16,.12);
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Lemonada','Tajawal',serif;font-weight:700;line-height:1.5;margin:0}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:99;transition:top .2s}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* ---------- header ---------- */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(251,245,236,.86);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .25s, box-shadow .25s}
+.site-head.stuck{border-bottom-color:var(--line);box-shadow:0 6px 20px rgba(30,20,16,.06)}
+.head-in{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:9px;font-family:'Lemonada',serif;font-size:19px;line-height:1.2}
+.brand svg{flex:0 0 auto}
+.brand small{display:block;font-family:'Tajawal',sans-serif;font-size:11px;color:var(--muted);letter-spacing:.5px;font-weight:400}
+.head-nav{display:none;gap:22px;margin-inline-start:auto;font-size:15px;color:var(--ink-2)}
+.head-nav a{padding:6px 2px;border-bottom:2px solid transparent}
+.head-nav a:hover{border-bottom-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:#1FA855;color:#fff;box-shadow:0 6px 16px rgba(31,168,85,.28)}
+.btn-wa:hover{background:#178a45}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 6px 16px rgba(201,135,63,.3)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-outline{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold-2)}
+.head-cta{margin-inline-start:auto}
+.head-nav + .head-cta{margin-inline-start:0}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:82svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,12,8,.55) 0%,rgba(20,12,8,.25) 35%,rgba(20,12,8,.86) 100%)}
+.hero-in{padding:96px 0 42px;max-width:640px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,9vw,54px);line-height:1.35;margin-bottom:14px;text-wrap:balance}
+.hero p{font-size:clamp(15px,4.2vw,18px);color:rgba(255,255,255,.9);max-width:34ch;margin-bottom:22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:rgba(255,255,255,.9)}
+.dot{width:9px;height:9px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.22)}
+.status.closed .dot{background:#F87171;box-shadow:0 0 0 4px rgba(248,113,113,.2)}
+
+/* ---------- features ---------- */
+.features{background:var(--ink);color:var(--cream);padding:26px 0}
+.features ul{display:grid;gap:18px}
+.features li{display:flex;align-items:center;gap:12px;font-size:15px}
+.features svg{flex:0 0 auto;color:var(--gold-soft)}
+.features strong{display:block;font-size:16px}
+.features span{color:rgba(251,245,236,.68);font-size:13.5px;line-height:1.5;display:block}
+
+/* ---------- generic section ---------- */
+section{scroll-margin-top:80px}
+.sec{padding:56px 0}
+.sec-head{text-align:center;margin-bottom:30px}
+.sec-head h2{font-size:clamp(23px,6.4vw,34px);margin-bottom:8px}
+.sec-head p{color:var(--muted);font-size:15px;max-width:46ch;margin:0 auto}
+.kicker{display:block;color:var(--gold-2);font-size:12.5px;letter-spacing:2px;margin-bottom:6px;font-weight:700}
+
+/* ---------- about ---------- */
+.about{display:grid;gap:22px;align-items:center}
+.about-img{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about h2{font-size:clamp(22px,6vw,32px);margin-bottom:12px}
+.about p{color:var(--ink-2);margin-bottom:12px}
+.about p:last-child{margin-bottom:0}
+
+/* ---------- menu ---------- */
+#menu{background:var(--cream-2)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:0 -18px 18px;padding-inline:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;font-family:'Tajawal',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink-2);background:#fff;border:1.5px solid var(--line);padding:9px 16px;border-radius:999px;cursor:pointer;transition:.2s}
+.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.menu-grid{display:grid;gap:14px}
+.cat-title{display:none}
+.menu-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 8px;box-shadow:0 2px 10px rgba(30,20,16,.04)}
+.menu-card h3{font-family:'Tajawal',sans-serif;font-size:17px;font-weight:700;color:var(--gold-2);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.menu-card h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.item{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed #EFE3D3}
+.item:last-child{border-bottom:0}
+.item-name{font-weight:700;font-size:15.5px}
+.item-desc{color:var(--muted);font-size:12.5px;line-height:1.4;display:block;font-weight:400;margin-top:1px}
+.leader{flex:1;border-bottom:1px dotted #D8C6B0;transform:translateY(-3px)}
+.price{font-weight:700;color:var(--ink);white-space:nowrap;font-size:15px}
+.price span{font-size:11px;color:var(--muted);font-weight:400}
+.menu-note{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+
+/* ---------- band ---------- */
+.band{position:relative;color:#fff;isolation:isolate;overflow:hidden;text-align:center}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(24,15,10,.72)}
+.band .wrap{padding:52px 18px}
+.band h2{font-size:clamp(21px,5.6vw,30px);margin-bottom:10px}
+.band p{color:rgba(255,255,255,.85);font-size:15px;margin-bottom:20px}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gal button{padding:0;border:0;background:#000;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;aspect-ratio:1/1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.06)}
+.gal button:first-child{grid-column:span 2;aspect-ratio:16/10}
+
+/* ---------- hours + location ---------- */
+.info{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 2px 10px rgba(30,20,16,.04)}
+.card h3{font-size:19px;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+.card h3 svg{color:var(--gold)}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours th,.hours td{padding:10px 0;border-bottom:1px dashed #EFE3D3;text-align:start;font-weight:400}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours td{text-align:end;color:var(--ink-2);font-weight:700}
+.hours tr.today th,.hours tr.today td{color:var(--gold-2)}
+.hours tr.today th::before{content:"• ";color:var(--gold)}
+.hint{font-size:13px;color:var(--muted);margin-top:12px}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-bottom:14px;background:#e9e1d6}
+.map iframe{display:block;width:100%;height:220px;border:0}
+.addr{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2);margin-bottom:16px}
+.addr svg{flex:0 0 auto;color:var(--gold);margin-top:3px}
+
+/* ---------- footer ---------- */
+.site-foot{background:var(--ink);color:rgba(251,245,236,.8);padding:40px 0 26px;margin-top:0}
+.foot-top{display:grid;gap:22px;margin-bottom:26px}
+.foot-brand{display:flex;align-items:center;gap:10px;color:var(--cream);font-family:'Lemonada',serif;font-size:18px}
+.foot-brand small{display:block;font-family:'Tajawal',sans-serif;font-size:11.5px;color:rgba(251,245,236,.6);font-weight:400}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px}
+.foot-links a{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(251,245,236,.22);border-radius:999px;padding:8px 14px;font-size:13.5px;transition:.2s}
+.foot-links a:hover{border-color:var(--gold);color:#fff}
+.foot-bottom{border-top:1px solid rgba(251,245,236,.14);padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-size:12.5px;color:rgba(251,245,236,.55)}
+.foot-bottom a{color:var(--gold-soft)}
+
+/* ---------- floating whatsapp ---------- */
+.fab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:#1FA855;color:#fff;padding:13px 18px;border-radius:999px;font-weight:700;font-size:15px;box-shadow:0 10px 26px rgba(31,168,85,.4);transition:transform .18s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{flex:0 0 auto}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(16,10,7,.94);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:88svh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb-close{position:absolute;top:14px;inset-inline-end:14px;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer;display:grid;place-items:center}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- tablet / desktop ---------- */
+@media (min-width:640px){
+  .features ul{grid-template-columns:repeat(3,1fr);gap:22px}
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .gal button:first-child{grid-column:span 2;aspect-ratio:2/1}
+  .info{grid-template-columns:1fr 1fr}
+  .foot-top{grid-template-columns:1fr auto;align-items:center}
+  .hero-in{padding:120px 0 64px}
+}
+@media (min-width:900px){
+  body{font-size:18px}
+  .head-nav{display:flex}
+  .sec{padding:76px 0}
+  .about{grid-template-columns:1.05fr 1fr;gap:42px}
+  .hero{min-height:88svh}
+  .map iframe{height:260px}
+  .fab{inset-inline-start:auto;inset-inline-end:24px;bottom:24px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطى للمحتوى</a>
+
+<header class="site-head" id="top">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="قهوة الناصية - الرئيسية">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#C9873F" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#C9873F" stroke-width="1.7"/><path d="M7 3.5c.6.8.6 1.6 0 2.4M10.5 3.5c.6.8.6 1.6 0 2.4" stroke="#C9873F" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <span>قهوة الناصية<small>كافيه ومطعم</small></span>
+    </a>
+    <nav class="head-nav" aria-label="روابط الصفحة">
+      <a href="#menu">المنيو</a>
+      <a href="#gallery">صور المكان</a>
+      <a href="#hours">أوقات العمل</a>
+      <a href="#location">الموقع</a>
+    </nav>
+    <a class="btn btn-wa head-cta" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+      اطلب على واتساب
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-label="قهوة الناصية">
+    <img src="img-hero.webp" alt="باريستا بيصب لاتيه في كوب على كاونتر خشب" width="1600" height="895" fetchpriority="high">
+    <div class="wrap hero-in">
+      <span class="eyebrow">الزقازيق · شارع المديرية</span>
+      <h1>قهوة على أصولها،<br>وحتة تتعزّم عليها</h1>
+      <p>بنحمّص القهوة عندنا كل يوم، والفطار بلدي على أصوله. اقعد براحتك، واطلب من مكانك.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">اطلب على واتساب</a>
+        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>
+      </div>
+      <div class="status" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">جاري التحقق من المواعيد…</span></div>
+    </div>
+  </section>
+
+  <div class="features">
+    <div class="wrap">
+      <ul>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="currentColor" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="currentColor" stroke-width="1.7"/></svg>
+          <div><strong>قهوة طازة كل يوم</strong><span>بنحمّص ونطحن في المحل، مش بنخزّن</span></div>
+        </li>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14h16M6 14a6 6 0 0 1 12 0M5 18h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 4v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <div><strong>فطار بلدي</strong><span>فول وطعمية وبيض، من ٩ الصبح</span></div>
+        </li>
+        <li>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9a15 15 0 0 1 18 0M6.5 12.5a10 10 0 0 1 11 0M10 16a5 5 0 0 1 4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg>
+          <div><strong>واي فاي وشتغل براحتك</strong><span>نت سريع وفيشات في كل طرابيزة</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="about-img rv">
+        <img src="img-atmosphere.webp" alt="كاونتر قهوة الناصية بلمبات معلقة وأرفف خشب" loading="lazy" width="1200" height="800">
+      </div>
+      <div class="rv">
+        <span class="kicker">عن المكان</span>
+        <h2>مكان صغير، دفي وطعمه مش بيتنسي</h2>
+        <p>بدأنا الناصية بحلم بسيط: إن أهل الحي يكون ليهم مكان يشربوا فيه قهوة محترمة بسعر معقول، ويقعدوا فيه من غير ما يحسوا إنهم مستعجلين.</p>
+        <p>عندنا طرابيزات جوه وبرّا، وقهوة إسبرسو على مكنة إيطالي، وحلويات بنعملها كل يوم في المطبخ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="menu">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">المنيو</span>
+        <h2>اختار من اللي يعجبك</h2>
+        <p>كل الأسعار بالجنيه المصري، وشاملة الضريبة.</p>
+      </div>
+      <div class="tabs rv" role="group" aria-label="أقسام المنيو">
+        <button class="tab" aria-pressed="true" data-cat="all">كل حاجة</button>
+        <button class="tab" aria-pressed="false" data-cat="hot">قهوة ساخنة</button>
+        <button class="tab" aria-pressed="false" data-cat="cold">مشروبات باردة</button>
+        <button class="tab" aria-pressed="false" data-cat="juice">عصائر</button>
+        <button class="tab" aria-pressed="false" data-cat="food">فطار وساندوتشات</button>
+        <button class="tab" aria-pressed="false" data-cat="sweet">حلويات</button>
+      </div>
+      <div class="menu-grid" id="menu-grid">
+
+        <div class="menu-card rv" data-cat="hot">
+          <h3>قهوة ساخنة</h3>
+          <div class="item"><div><span class="item-name">قهوة تركي</span><span class="item-desc">على الرمل، مظبوطة أو سادة</span></div><span class="leader"></span><span class="price">25 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">قهوة فرنساوي</span><span class="item-desc">حليب مبخّر ووش كريمي</span></div><span class="leader"></span><span class="price">30 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">إسبريسو سنجل / دوبل</span></div><span class="leader"></span><span class="price">25 / 35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">كابتشينو</span><span class="item-desc">إسبريسو وحليب مرغي</span></div><span class="leader"></span><span class="price">50 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">لاتيه</span></div><span class="leader"></span><span class="price">55 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">نسكافيه</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">شاي</span><span class="item-desc">كشري أو فتحي</span></div><span class="leader"></span><span class="price">15 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">شاي بالنعناع</span></div><span class="leader"></span><span class="price">20 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">سحلب</span><span class="item-desc">بالمكسرات والقرفة</span></div><span class="leader"></span><span class="price">45 <span>ج.م</span></span></div>
+        </div>
+
+        <div class="menu-card rv" data-cat="cold">
+          <h3>مشروبات باردة</h3>
+          <div class="item"><div><span class="item-name">آيس لاتيه</span></div><span class="leader"></span><span class="price">60 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">آيس كوفي</span><span class="item-desc">إسبريسو بارد على تلج</span></div><span class="leader"></span><span class="price">55 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">فرابيه كراميل</span></div><span class="leader"></span><span class="price">65 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">ميلك شيك شوكولاتة</span></div><span class="leader"></span><span class="price">70 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">سموذي مانجو</span></div><span class="leader"></span><span class="price">60 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">موهيتو نعناع</span></div><span class="leader"></span><span class="price">50 <span>ج.م</span></span></div>
+        </div>
+
+        <div class="menu-card rv" data-cat="juice">
+          <h3>عصائر طازة</h3>
+          <div class="item"><div><span class="item-name">عصير مانجو</span><span class="item-desc">موسم وطازة</span></div><span class="leader"></span><span class="price">45 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">عصير برتقال</span></div><span class="leader"></span><span class="price">40 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">ليمون بالنعناع</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">عصير فراولة</span></div><span class="leader"></span><span class="price">45 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">تمر هندي</span></div><span class="leader"></span><span class="price">30 <span>ج.م</span></span></div>
+        </div>
+
+        <div class="menu-card rv" data-cat="food">
+          <h3>فطار وساندوتشات</h3>
+          <div class="item"><div><span class="item-name">فول وطعمية</span><span class="item-desc">بالسلطة والعيش البلدي</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">طعمية (٦ حبات)</span></div><span class="leader"></span><span class="price">20 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">ساندوتش جبنة رومي</span></div><span class="leader"></span><span class="price">30 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">بيض بالبسطرمة</span></div><span class="leader"></span><span class="price">55 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">شاورما فراخ</span><span class="item-desc">بالثومية والمخلل</span></div><span class="leader"></span><span class="price">75 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">برجر لحم</span><span class="item-desc">مع بطاطس</span></div><span class="leader"></span><span class="price">95 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">بطاطس مقلية</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
+        </div>
+
+        <div class="menu-card rv" data-cat="sweet">
+          <h3>حلويات</h3>
+          <div class="item"><div><span class="item-name">أم علي</span><span class="item-desc">بالقشطة والمكسرات</span></div><span class="leader"></span><span class="price">45 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">رز بلبن</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">تشيز كيك</span><span class="item-desc">قطعة من عمل المطبخ</span></div><span class="leader"></span><span class="price">55 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">كيكة شوكولاتة</span></div><span class="leader"></span><span class="price">50 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">وافل</span><span class="item-desc">شوكولاتة أو نوتيلا</span></div><span class="leader"></span><span class="price">60 <span>ج.م</span></span></div>
+        </div>
+
+      </div>
+      <p class="menu-note">في حاجة مش في المنيو؟ كلمنا على واتساب وإحنا نظبطها.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-label="حجز ومناسبات">
+    <img src="img-band.webp" alt="مكنة إسبريسو وسبورة المنيو في الكافيه" loading="lazy" width="1200" height="800">
+    <div class="wrap">
+      <h2>عندك مناسبة أو عايز تحجز طرابيزة؟</h2>
+      <p>بنعمل حجوزات للعزايم وأعياد الميلاد، ونقدر نجهزلك بوفيه صغير على قد المكان.</p>
+      <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">كلمنا على واتساب</a>
+    </div>
+  </section>
+
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="kicker">صور المكان</span>
+        <h2>شوف الناصية من جوه</h2>
+        <p>دوس على أي صورة تكبر.</p>
+      </div>
+      <div class="gal rv" id="gal">
+        <button type="button" data-full="img-1.webp" aria-label="افتح صورة: طرابيزة جانب الشباك"><img src="img-1.webp" alt="طرابيزة صغيرة جانب الشباك وفناجين قهوة" loading="lazy" width="900" height="900"></button>
+        <button type="button" data-full="img-2.webp" aria-label="افتح صورة: كوب لاتيه"><img src="img-2.webp" alt="كوب قهوة لاتيه برسمة قلب على الطربيزة" loading="lazy" width="900" height="900"></button>
+        <button type="button" data-full="img-3.webp" aria-label="افتح صورة: طعمية ومخلل"><img src="img-3.webp" alt="طبق طعمية مع مخلل وليمون" loading="lazy" width="900" height="900"></button>
+        <button type="button" data-full="img-4.webp" aria-label="افتح صورة: تشيز كيك"><img src="img-4.webp" alt="قطعة تشيز كيك على طبق أسود" loading="lazy" width="900" height="900"></button>
+        <button type="button" data-full="img-5.webp" aria-label="افتح صورة: عصير برتقال"><img src="img-5.webp" alt="كوب عصير برتقال طازة بشرحة ليمون" loading="lazy" width="900" height="900"></button>
+        <button type="button" data-full="img-6.webp" aria-label="افتح صورة: لاتيه على حبوب البن"><img src="img-6.webp" alt="كوب لاتيه فوق حبوب بن محمصة" loading="lazy" width="900" height="900"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="hours" style="padding-top:0">
+    <div class="wrap info">
+      <div class="card rv">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> أوقات العمل</h3>
+        <table class="hours">
+          <tbody>
+            <tr data-days="6,0,1,2,3,4"><th>السبت – الخميس</th><td>٩:٠٠ ص – ١٢:٠٠ م</td></tr>
+            <tr data-days="5"><th>الجمعة</th><td>١:٠٠ م – ١٢:٠٠ م</td></tr>
+          </tbody>
+        </table>
+        <p class="hint">المطبخ بيقفل ١١:٣٠ بالليل. آخر أوردر قهوة ١١:٤٥.</p>
+      </div>
+      <div class="card rv" id="location">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg> مكانا فين</h3>
+        <div class="map">
+          <iframe src="https://maps.google.com/maps?q=30.5877,31.5020&hl=ar&z=15&output=embed" title="خريطة موقع قهوة الناصية في الزقازيق" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="addr">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          <span>شارع المديرية، أمام مسجد الشرقية، الزقازيق، الشرقية</span>
+        </div>
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=30.5877,31.5020" target="_blank" rel="noopener">افتح في خرائط جوجل</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#E7C08C" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#E7C08C" stroke-width="1.7"/></svg>
+          <span>قهوة الناصية<small>كافيه ومطعم · الزقازيق</small></span>
+        </div>
+        <p style="margin-top:12px;font-size:14px"><a href="tel:+201000000000" dir="ltr" style="display:inline-block">010 0000 0000</a></p>
+      </div>
+      <nav class="foot-links" aria-label="حسابات السوشيال ميديا">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="فيسبوك">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H17V4.6c-.3-.04-1.3-.13-2.45-.13-2.42 0-4.05 1.48-4.05 4.2v2.24H7.8V14h2.7v8h3Z"/></svg> فيسبوك
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="انستجرام">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></svg> انستجرام
+        </a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="تيك توك">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3h-2.6v11.3a2.4 2.4 0 1 1-2.4-2.4c.2 0 .4 0 .6.06V9.3a5 5 0 1 0 4.4 4.95V8.6a5.3 5.3 0 0 0 3 1v-2.5a2.9 2.9 0 0 1-3-3Z"/></svg> تيك توك
+        </a>
+        <a href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener" aria-label="واتساب">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Z"/></svg> واتساب
+        </a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> قهوة الناصية. كل الحقوق محفوظة.</span>
+      <span>تصميم وتطوير <a href="https://omarashrafsallam81-ship-it.github.io/portfolio/" target="_blank" rel="noopener">عمر سلام</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener" aria-label="اطلب على واتساب">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+  اطلب
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="صورة كبيرة">
+  <button class="lb-close" id="lb-close" aria-label="اقفل الصورة">✕</button>
+  <img id="lb-img" src="" alt="">
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* header shadow */
+  var head = document.querySelector('.site-head');
+  var onScroll = function(){ head.classList.toggle('stuck', window.scrollY > 8); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* menu tabs */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('.menu-card');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed', String(t === tab)); });
+      var cat = tab.getAttribute('data-cat');
+      cards.forEach(function(card){
+        var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.hidden = !show;
+        if(show) card.classList.add('in');
+      });
+    });
+  });
+
+  /* reveal on scroll */
+  var rv = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* lightbox */
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lb-img');
+  var lbClose = document.getElementById('lb-close');
+  var lastFocus = null;
+  function openLb(src, alt){
+    lastFocus = document.activeElement;
+    lbImg.src = src; lbImg.alt = alt || '';
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    lbImg.src = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('#gal button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var img = btn.querySelector('img');
+      openLb(btn.getAttribute('data-full'), img ? img.alt : '');
+    });
+  });
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && lb.classList.contains('open')) closeLb();
+  });
+
+  /* open / closed badge, Egypt time */
+  var OPEN_HOUR = 9, OPEN_HOUR_FRI = 13, CLOSE_HOUR = 24;
+  function cairoParts(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone:'Africa/Cairo', weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false
+      }).formatToParts(new Date());
+      var get = function(t){ var p = parts.find(function(x){ return x.type === t; }); return p ? p.value : ''; };
+      var days = {Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6};
+      return { day: days[get('weekday')], mins: parseInt(get('hour'),10) * 60 + parseInt(get('minute'),10) };
+    }catch(err){
+      var d = new Date();
+      return { day: d.getDay(), mins: d.getHours() * 60 + d.getMinutes() };
+    }
+  }
+  var now = cairoParts();
+  var opens = (now.day === 5) ? OPEN_HOUR_FRI : OPEN_HOUR;
+  var isOpen = now.mins >= opens * 60 && now.mins < CLOSE_HOUR * 60;
+  var status = document.getElementById('status');
+  var statusText = document.getElementById('status-text');
+  if(isOpen){
+    status.classList.remove('closed');
+    statusText.textContent = 'مفتوح دلوقتي · لحد ١٢ بالليل';
+  } else {
+    status.classList.add('closed');
+    statusText.textContent = (now.day === 5) ? 'مقفول دلوقتي · بنفتح الجمعة ١ بعد الصلاة' : 'مقفول دلوقتي · بنفتح ٩ الصبح';
+  }
+  document.querySelectorAll('.hours tr').forEach(function(row){
+    var days = (row.getAttribute('data-days') || '').split(',');
+    if(days.indexOf(String(now.day)) > -1) row.classList.add('today');
+  });
+})();
+</script>
+</body>
+</html>
