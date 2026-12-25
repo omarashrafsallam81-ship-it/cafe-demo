@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>قهوة الناصية | كافيه ومطعم في الزقازيق</title>
 <meta name="description" content="قهوة الناصية - كافيه ومطعم في الزقازيق. قهوة طازة، فطار بلدي، حلويات بيتي، وأماكن للقعدة والشغل. اطلب على واتساب.">
-<meta name="theme-color" content="#F8F4ED">
+<meta name="theme-color" content="#101C16">
 <meta property="og:type" content="website">
 <meta property="og:title" content="قهوة الناصية | كافيه ومطعم في الزقازيق">
 <meta property="og:description" content="قهوة طازة، فطار بلدي، وحلويات بيتي. تعالى اقعد معانا في الناصية.">
@@ -275,6 +275,92 @@ h1,h2,h3{font-family:'Tajawal',system-ui,sans-serif;font-weight:700;line-height:
 .fab{background:#3C6B53;box-shadow:none;border-radius:8px;padding:12px 16px}
 .lb img{border-radius:6px}
 .rv{opacity:1;transform:none;transition:none}
+/* ---------- premium pass: deep ground, metallic accent, loud headline ---------- */
+:root{
+  --ink:#F1E9DC; --ink-2:#D9CEBD;
+  --cream:#101C16; --cream-2:#0B1410;
+  --gold:#C89A57; --gold-2:#B0843F; --gold-soft:#E0BE86;
+  --muted:#9C9486;
+  --line:rgba(241,233,220,.16); --white:#fff;
+}
+body{background:var(--cream);color:var(--ink)}
+.site-head{background:rgba(16,28,22,.82);backdrop-filter:blur(10px)}
+.site-head.stuck{border-bottom-color:var(--line);box-shadow:none}
+.brand{color:var(--ink)}
+.brand small{color:var(--muted)}
+.head-nav{color:var(--ink-2)}
+.head-nav a:hover{border-bottom-color:var(--gold)}
+.head-cta{background:none;color:var(--ink);border:1px solid rgba(241,233,220,.3)}
+.head-cta:hover{border-color:var(--gold);color:var(--gold)}
+.hero{min-height:100svh;min-height:100dvh}
+.hero img{filter:saturate(1.02) contrast(1.06) brightness(.92)}
+.hero::after{background:linear-gradient(180deg,rgba(8,14,11,.6) 0%,rgba(8,14,11,.44) 30%,rgba(8,14,11,.78) 70%,rgba(10,17,13,.98) 100%)}
+.hero-in{padding:110px 18px 96px;max-width:640px}
+.hero h1{font-size:clamp(29px,7.8vw,52px);line-height:1.42;letter-spacing:-.2px;margin-bottom:18px}
+.hero p{font-size:clamp(14.5px,4vw,17px);color:rgba(241,233,220,.84);max-width:30ch;margin-bottom:24px}
+.eyebrow{color:var(--gold);letter-spacing:.7px;font-size:12.5px;margin-bottom:16px}
+.btn{border-radius:2px;padding:14px 22px;font-size:15px}
+.btn-gold{background:var(--gold);color:#14100C;font-weight:700}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{border-color:rgba(241,233,220,.42);color:var(--ink)}
+.btn-ghost:hover{background:rgba(241,233,220,.08)}
+.status{color:rgba(241,233,220,.78);font-size:13.5px}
+.features{background:none;border-block:1px solid var(--line);color:var(--ink);padding:34px 0}
+.features strong{color:var(--ink);font-size:15.5px}
+.features span{color:var(--muted);font-size:13px}
+.features svg{color:var(--gold);opacity:1}
+.sec{padding:78px 0}
+.sec-head{margin-bottom:40px}
+.sec-head h2{font-size:clamp(24px,6.2vw,34px);line-height:1.45;margin-bottom:12px;color:var(--ink)}
+.sec-head p{color:var(--muted);font-size:15px}
+.kicker{color:var(--gold);letter-spacing:1.6px;font-size:11.5px;font-weight:400;margin-bottom:12px}
+.about h2{font-size:clamp(23px,6vw,32px);color:var(--ink)}
+.about p{color:var(--ink-2);font-size:16px}
+.about-img{border-radius:2px;box-shadow:none}
+.about-img img{filter:saturate(1.02) contrast(1.04)}
+#menu{background:var(--cream-2);border-block:1px solid var(--line)}
+.tabs{gap:17px;margin:0 0 24px;padding:0 0 10px;border-bottom:1px solid var(--line)}
+.tab{color:var(--muted);font-size:14.5px;padding:6px 0}
+.tab[aria-pressed="true"]{color:var(--ink);font-weight:700;box-shadow:inset 0 -1.5px 0 var(--gold)}
+.menu-grid{gap:26px}
+.menu-card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:20px 0 6px}
+.menu-card h3{color:var(--gold);font-size:12.5px;letter-spacing:1.8px;font-weight:400;margin-bottom:10px;font-family:'Tajawal',sans-serif}
+.item{padding:15px 0;border-bottom:1px solid rgba(241,233,220,.1)}
+.item-name{font-size:18px;font-weight:700;color:var(--ink)}
+.item-desc{color:var(--muted);font-size:13px;margin-top:2px}
+.leader{border-bottom:0;background-image:none;border-bottom:1px dotted rgba(241,233,220,.24);transform:translateY(-5px)}
+.price{color:var(--gold-soft);font-size:17px;font-weight:700}
+.price span{color:var(--muted);font-size:11px}
+.menu-note{color:var(--muted);font-size:13px;margin-top:24px}
+.band::after{background:rgba(8,14,11,.8)}
+.band h2{font-size:clamp(22px,5.6vw,30px)}
+.band p{color:rgba(241,233,220,.8)}
+.card{background:none;border:1px solid var(--line);border-radius:2px;padding:24px;box-shadow:none}
+.card h3{color:var(--ink);font-size:17px}
+.card h3 svg{color:var(--gold);opacity:1}
+.hours th,.hours td{border-bottom:1px solid rgba(241,233,220,.1);padding:11px 0;color:var(--ink-2)}
+.hours td{color:var(--ink)}
+.hours tr.today th,.hours tr.today td{color:var(--gold)}
+.hours tr.today th::before{color:var(--gold)}
+.hint{color:var(--muted)}
+.map{border-color:var(--line);border-radius:2px;background:#0d1712}
+.addr{color:var(--ink-2);font-size:14.5px}
+.addr svg{color:var(--gold)}
+.btn-outline{background:none;border:1px solid var(--line);color:var(--ink)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.gal{gap:10px}
+.gal button{border-radius:2px}
+.gal img{filter:saturate(1.03) contrast(1.04)}
+.site-foot{background:var(--cream-2);border-top:1px solid var(--line);color:var(--muted)}
+.foot-brand{color:var(--ink)}
+.foot-brand small{color:var(--muted)}
+.foot-links a{color:var(--muted)}
+.foot-links a:hover{color:var(--gold)}
+.foot-bottom{border-top-color:var(--line);color:var(--muted)}
+.foot-bottom a{color:var(--gold)}
+.fab{background:#1F6B47;border-radius:2px;opacity:0;visibility:hidden}
+.fab.show{opacity:1;visibility:visible}
+.lb{background:rgba(8,14,11,.97)}
 </style>
 </head>
 <body>
@@ -283,7 +369,7 @@ h1,h2,h3{font-family:'Tajawal',system-ui,sans-serif;font-weight:700;line-height:
 <header class="site-head" id="top">
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="قهوة الناصية - الرئيسية">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#A98A63" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#A98A63" stroke-width="1.7"/><path d="M7 3.5c.6.8.6 1.6 0 2.4M10.5 3.5c.6.8.6 1.6 0 2.4" stroke="#A98A63" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#C89A57" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#C89A57" stroke-width="1.7"/><path d="M7 3.5c.6.8.6 1.6 0 2.4M10.5 3.5c.6.8.6 1.6 0 2.4" stroke="#C89A57" stroke-width="1.7" stroke-linecap="round"/></svg>
       <span>قهوة الناصية<small>كافيه ومطعم</small></span>
     </a>
     <nav class="head-nav" aria-label="روابط الصفحة">
@@ -481,7 +567,7 @@ h1,h2,h3{font-family:'Tajawal',system-ui,sans-serif;font-weight:700;line-height:
     <div class="foot-top">
       <div>
         <div class="foot-brand">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#A98A63" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#A98A63" stroke-width="1.7"/></svg>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#C89A57" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#C89A57" stroke-width="1.7"/></svg>
           <span>قهوة الناصية<small>كافيه ومطعم · الزقازيق</small></span>
         </div>
         <p style="margin-top:12px;font-size:14px"><a href="tel:+201000000000" dir="ltr" style="display:inline-block">010 0000 0000</a></p>
@@ -526,7 +612,11 @@ h1,h2,h3{font-family:'Tajawal',system-ui,sans-serif;font-weight:700;line-height:
 
   /* header shadow */
   var head = document.querySelector('.site-head');
-  var onScroll = function(){ head.classList.toggle('stuck', window.scrollY > 8); };
+  var fab = document.querySelector('.fab');
+  var onScroll = function(){
+    head.classList.toggle('stuck', window.scrollY > 8);
+    if(fab) fab.classList.toggle('show', window.scrollY > window.innerHeight * 0.7);
+  };
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
 
   /* menu tabs */
