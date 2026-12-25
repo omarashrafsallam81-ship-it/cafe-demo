@@ -46,10 +46,10 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- header ---------- */
 .site-head{position:sticky;top:0;z-index:50;background:rgba(251,245,236,.86);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .25s, box-shadow .25s}
 .site-head.stuck{border-bottom-color:var(--line);box-shadow:0 6px 20px rgba(30,20,16,.06)}
-.head-in{display:flex;align-items:center;gap:14px;height:66px}
-.brand{display:flex;align-items:center;gap:9px;font-family:'Lemonada',serif;font-size:19px;line-height:1.2}
+.head-in{display:flex;align-items:center;gap:10px;height:66px}
+.brand{display:flex;align-items:center;gap:9px;font-family:'Lemonada',serif;font-size:17px;line-height:1.2;white-space:nowrap;flex:0 0 auto}
 .brand svg{flex:0 0 auto}
-.brand small{display:block;font-family:'Tajawal',sans-serif;font-size:11px;color:var(--muted);letter-spacing:.5px;font-weight:400}
+.brand small{display:block;font-family:'Tajawal',sans-serif;font-size:10.5px;color:var(--muted);letter-spacing:.5px;font-weight:400}
 .head-nav{display:none;gap:22px;margin-inline-start:auto;font-size:15px;color:var(--ink-2)}
 .head-nav a{padding:6px 2px;border-bottom:2px solid transparent}
 .head-nav a:hover{border-bottom-color:var(--gold)}
@@ -63,7 +63,7 @@ ul{margin:0;padding:0;list-style:none}
 .btn-ghost:hover{background:rgba(255,255,255,.14)}
 .btn-outline{border-color:var(--line);background:#fff;color:var(--ink)}
 .btn-outline:hover{border-color:var(--gold);color:var(--gold-2)}
-.head-cta{margin-inline-start:auto}
+.head-cta{margin-inline-start:auto;white-space:nowrap;flex:0 0 auto;font-size:13.5px;padding:10px 15px}
 .head-nav + .head-cta{margin-inline-start:0}
 
 /* ---------- hero ---------- */
@@ -194,6 +194,8 @@ section{scroll-margin-top:80px}
 }
 @media (min-width:900px){
   body{font-size:18px}
+  .brand{font-size:19px}
+  .head-cta{font-size:15px;padding:12px 20px}
   .head-nav{display:flex}
   .sec{padding:76px 0}
   .about{grid-template-columns:1.05fr 1fr;gap:42px}
@@ -294,7 +296,8 @@ section{scroll-margin-top:80px}
           <h3>قهوة ساخنة</h3>
           <div class="item"><div><span class="item-name">قهوة تركي</span><span class="item-desc">على الرمل، مظبوطة أو سادة</span></div><span class="leader"></span><span class="price">25 <span>ج.م</span></span></div>
           <div class="item"><div><span class="item-name">قهوة فرنساوي</span><span class="item-desc">حليب مبخّر ووش كريمي</span></div><span class="leader"></span><span class="price">30 <span>ج.م</span></span></div>
-          <div class="item"><div><span class="item-name">إسبريسو سنجل / دوبل</span></div><span class="leader"></span><span class="price">25 / 35 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">إسبريسو سنجل</span></div><span class="leader"></span><span class="price">25 <span>ج.م</span></span></div>
+          <div class="item"><div><span class="item-name">إسبريسو دوبل</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
           <div class="item"><div><span class="item-name">كابتشينو</span><span class="item-desc">إسبريسو وحليب مرغي</span></div><span class="leader"></span><span class="price">50 <span>ج.م</span></span></div>
           <div class="item"><div><span class="item-name">لاتيه</span></div><span class="leader"></span><span class="price">55 <span>ج.م</span></span></div>
           <div class="item"><div><span class="item-name">نسكافيه</span></div><span class="leader"></span><span class="price">35 <span>ج.م</span></span></div>
@@ -380,8 +383,8 @@ section{scroll-margin-top:80px}
         <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> أوقات العمل</h3>
         <table class="hours">
           <tbody>
-            <tr data-days="6,0,1,2,3,4"><th>السبت – الخميس</th><td>٩:٠٠ ص – ١٢:٠٠ م</td></tr>
-            <tr data-days="5"><th>الجمعة</th><td>١:٠٠ م – ١٢:٠٠ م</td></tr>
+            <tr data-days="6,0,1,2,3,4"><th>السبت – الخميس</th><td>من ٩ الصبح لـ ١٢ بالليل</td></tr>
+            <tr data-days="5"><th>الجمعة</th><td>من ١ الضهر لـ ١٢ بالليل</td></tr>
           </tbody>
         </table>
         <p class="hint">المطبخ بيقفل ١١:٣٠ بالليل. آخر أوردر قهوة ١١:٤٥.</p>
