@@ -4,366 +4,233 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>قهوة الناصية | كافيه ومطعم في الزقازيق</title>
-<meta name="description" content="قهوة الناصية - كافيه ومطعم في الزقازيق. قهوة طازة، فطار بلدي، حلويات بيتي، وأماكن للقعدة والشغل. اطلب على واتساب.">
-<meta name="theme-color" content="#101C16">
+<meta name="description" content="قهوة الناصية - كافيه ومطعم في الزقازيق. قهوة طحنة طازة، فطار بلدي، حلويات بيتي، وأماكن للقعدة والشغل. احجز طرابيزتك على واتساب.">
+<meta name="theme-color" content="#0F1F38">
 <meta property="og:type" content="website">
 <meta property="og:title" content="قهوة الناصية | كافيه ومطعم في الزقازيق">
 <meta property="og:description" content="قهوة طازة، فطار بلدي، وحلويات بيتي. تعالى اقعد معانا في الناصية.">
 <meta property="og:image" content="https://omarashrafsallam81-ship-it.github.io/cafe-demo/img-hero.webp">
 <link rel="preload" href="font-tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="font-lemonada-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img-hero.webp" as="image">
+<link rel="preload" href="font-tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img-atmosphere.webp" as="image">
 <style>
 @font-face{font-family:'Tajawal';src:url('font-tajawal-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Tajawal';src:url('font-tajawal-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Lemonada';src:url('font-lemonada-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-
+/* ---------- reference pass: navy ground, gold accent, corporate card grammar ---------- */
 :root{
-  --ink:#1E1410; --ink-2:#3B2A20; --cream:#FBF5EC; --cream-2:#F5EBDC;
-  --gold:#C9873F; --gold-2:#A96A2A; --gold-soft:#E7C08C; --muted:#7C6A5C;
-  --line:#E4D6C4; --white:#fff;
-  --shadow:0 10px 30px rgba(30,20,16,.12);
-  --r:18px;
+  --navy:#0F1F38; --navy-2:#16294A; --navy-3:#0B1729;
+  --gold:#E3B04B; --gold-2:#C9963A; --gold-soft:#F3D9A4;
+  --ink:#17233A; --ink-2:#41506A; --muted:#6B7994;
+  --page:#F4F6FA; --line:#E3E9F2; --white:#fff;
+  --shadow:0 2px 10px rgba(15,31,56,.06);
+  --shadow-lg:0 18px 40px rgba(9,20,38,.22);
+  --r:12px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--cream);color:var(--ink);
-  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
-  font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;
-}
+body{margin:0;background:var(--page);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16.5px;line-height:1.7;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:'Lemonada','Tajawal',serif;font-weight:700;line-height:1.62;margin:0}
+h1,h2,h3{font-family:'Tajawal',sans-serif;font-weight:700;line-height:1.35;margin:0;letter-spacing:0}
 p{margin:0}
 ul{margin:0;padding:0;list-style:none}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:99;transition:top .2s}
-.skip:focus{top:12px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:12px;top:8px;background:#fff;color:var(--navy);padding:8px 12px;border-radius:8px;z-index:99}
 
-/* ---------- header ---------- */
-.site-head{position:sticky;top:0;z-index:50;background:rgba(251,245,236,.86);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .25s, box-shadow .25s}
-.site-head.stuck{border-bottom-color:var(--line);box-shadow:0 6px 20px rgba(30,20,16,.06)}
-.head-in{display:flex;align-items:center;gap:10px;height:66px}
-.brand{display:flex;align-items:center;gap:9px;font-family:'Lemonada',serif;font-size:17px;line-height:1.2;white-space:nowrap;flex:0 0 auto}
-.brand svg{flex:0 0 auto}
-.brand small{display:block;font-family:'Tajawal',sans-serif;font-size:10.5px;color:var(--muted);letter-spacing:.5px;font-weight:400}
-.head-nav{display:none;gap:22px;margin-inline-start:auto;font-size:15px;color:var(--ink-2)}
-.head-nav a{padding:6px 2px;border-bottom:2px solid transparent}
-.head-nav a:hover{border-bottom-color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s}
+/* top bar */
+.site-head{position:relative;z-index:60;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.site-head.stuck{box-shadow:0 8px 24px rgba(9,20,38,.28)}
+.head-in{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0 0}
+.brand{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:700;color:#fff;flex:0 0 auto}
+.brand small{display:block;font-size:10.5px;color:rgba(255,255,255,.62);font-weight:400;letter-spacing:0}
+.brand svg path{stroke:var(--gold)}
+.head-nav{display:grid;grid-template-columns:repeat(3,1fr);order:3;flex:1 0 100%;gap:0 6px;margin:0;padding:6px 0 0;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:rgba(255,255,255,.78);text-align:center}
+.head-nav a{padding:3px 0}
+.head-nav a:hover{color:var(--gold)}
+.head-nav a[aria-current="true"]{color:var(--gold);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:8px;border:1px solid transparent;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
 .btn:active{transform:translateY(1px)}
-.btn-wa{background:#1FA855;color:#fff;box-shadow:0 6px 16px rgba(31,168,85,.28)}
-.btn-wa:hover{background:#178a45}
-.btn-gold{background:var(--gold);color:#fff;box-shadow:0 6px 16px rgba(201,135,63,.3)}
-.btn-gold:hover{background:var(--gold-2)}
-.btn-ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.14)}
-.btn-outline{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-gold{background:var(--gold);color:#1A2233}
+.btn-gold:hover{background:var(--gold-2);color:#fff}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.34);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--ink)}
 .btn-outline:hover{border-color:var(--gold);color:var(--gold-2)}
-.head-cta{margin-inline-start:auto;white-space:nowrap;flex:0 0 auto;font-size:13.5px;padding:10px 15px}
-.head-nav + .head-cta{margin-inline-start:0}
+.btn-wa{background:var(--gold);color:#1A2233}
+.btn-wa:hover{background:var(--gold-2);color:#fff}
+.head-cta{order:2;margin-inline-start:auto;padding:9px 14px;font-size:13.5px}
 
-/* ---------- hero ---------- */
-.hero{position:relative;min-height:82svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,12,8,.55) 0%,rgba(20,12,8,.25) 35%,rgba(20,12,8,.86) 100%)}
-.hero-in{padding:96px 18px 42px;max-width:676px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;margin-bottom:16px}
-.hero h1{font-size:clamp(25px,7.2vw,46px);line-height:1.62;margin-bottom:16px;text-wrap:balance}
-.hero p{font-size:clamp(15px,4.2vw,18px);color:rgba(255,255,255,.9);max-width:34ch;margin-bottom:22px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
-.status{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:rgba(255,255,255,.9)}
-.dot{width:9px;height:9px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.22)}
-.status.closed .dot{background:#F87171;box-shadow:0 0 0 4px rgba(248,113,113,.2)}
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(1.06) brightness(.92)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(265deg,rgba(11,23,41,.97) 0%,rgba(11,23,41,.88) 46%,rgba(11,23,41,.52) 100%)}
+.hero-in{max-width:680px;padding:40px 20px 78px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:.3px;margin-bottom:12px}
+.hero h1{font-size:clamp(30px,8.4vw,54px);line-height:1.24;margin-bottom:14px}
+.hero p{color:rgba(255,255,255,.84);font-size:16px;max-width:44ch;margin-bottom:0}
+.gold-rule{width:56px;height:3px;border-radius:2px;background:var(--gold);margin-top:20px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;color:rgba(255,255,255,.9);font-size:12.5px}
+.status .dot{width:7px;height:7px;border-radius:50%;background:#4ADE80;display:inline-block}
+.status.closed .dot{background:#F0A34A}
 
-/* ---------- features ---------- */
-.features{background:var(--ink);color:var(--cream);padding:26px 0}
-.features ul{display:grid;gap:18px}
-.features li{display:flex;align-items:center;gap:12px;font-size:15px}
-.features svg{flex:0 0 auto;color:var(--gold-soft)}
-.features strong{display:block;font-size:16px}
-.features span{color:rgba(251,245,236,.68);font-size:13.5px;line-height:1.5;display:block}
+/* overlapping booking panel */
+.book{position:relative;z-index:5;margin:-54px auto 0;max-width:1080px;background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);padding:14px}
+.book form{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.field{display:flex;flex-direction:column;gap:2px;background:var(--page);border:1px solid var(--line);border-radius:10px;padding:7px 9px;text-align:start;min-width:0}
+.field label{font-size:10.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.field select,.field input{border:0;background:none;font-family:inherit;font-size:13.5px;color:var(--ink);padding:0;font-weight:700;width:100%;appearance:none;-webkit-appearance:none;text-overflow:ellipsis}
+.field select:focus,.field input:focus{outline:none}
+.book .btn{grid-column:1 / -1;width:100%;padding:13px 18px}
+.book-note{grid-column:1 / -1;font-size:11.5px;color:var(--muted);text-align:center;margin-top:2px}
 
-/* ---------- generic section ---------- */
-section{scroll-margin-top:80px}
-.sec{padding:56px 0}
-.sec-head{text-align:center;margin-bottom:30px}
-.sec-head h2{font-size:clamp(23px,6.4vw,34px);margin-bottom:8px}
-.sec-head p{color:var(--muted);font-size:15px;max-width:46ch;margin:0 auto}
-.kicker{display:block;color:var(--gold-2);font-size:12.5px;letter-spacing:2px;margin-bottom:6px;font-weight:700}
+/* trust strip */
+.trust{background:var(--navy);color:#fff;padding:24px 0}
+.trust ul{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+.trust li{display:flex;align-items:center;gap:10px}
+.trust svg{color:var(--gold);flex:0 0 auto}
+.trust strong{display:block;font-size:13.5px;line-height:1.35}
+.trust span{display:block;font-size:11.5px;color:rgba(255,255,255,.62);line-height:1.4}
 
-/* ---------- about ---------- */
-.about{display:grid;gap:22px;align-items:center}
-.about-img{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
-.about h2{font-size:clamp(22px,6vw,32px);margin-bottom:12px}
-.about p{color:var(--ink-2);margin-bottom:12px}
-.about p:last-child{margin-bottom:0}
+/* sections */
+.sec{padding:44px 0;scroll-margin-top:16px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sec-head .t{max-width:70%}
+.kicker{display:block;color:var(--gold-2);font-size:12px;font-weight:700;letter-spacing:.4px;margin-bottom:6px}
+.sec-head h2,.about h2{font-size:clamp(22px,5.6vw,32px);color:var(--navy);line-height:1.3}
+.sec-head p{color:var(--muted);font-size:14px;margin-top:6px}
+.pill{flex:0 0 auto;border:1px solid var(--gold);color:var(--gold-2);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pill:hover{background:var(--gold);color:#1A2233}
 
-/* ---------- menu ---------- */
-#menu{background:var(--cream-2)}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:0 -18px 18px;padding-inline:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+/* product-style cards */
+.grid3{display:grid;gap:14px}
+.card-p{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:4/3;background:#EAEFF7}
+.card-media img{width:100%;height:100%;object-fit:cover;filter:brightness(1.07) saturate(1.04)}
+.badge{position:absolute;top:10px;inset-inline-end:10px;background:var(--gold);color:#1A2233;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:6px}
+.heart{position:absolute;top:10px;inset-inline-start:10px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--navy);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.heart[aria-pressed="true"]{color:#E2574C}
+.pin{position:absolute;bottom:10px;inset-inline-end:10px;display:inline-flex;align-items:center;gap:4px;background:rgba(15,31,56,.78);color:#fff;font-size:11px;padding:4px 8px;border-radius:6px}
+.card-body{padding:12px 14px 14px}
+.card-body h3{font-size:16px;color:var(--navy);margin-bottom:2px}
+.card-body .desc{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.card-body .price{color:var(--gold-2);font-size:17px;font-weight:700}
+.card-body .price span{font-size:11px;color:var(--muted);font-weight:400}
+.specs{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-2)}
+.specs span{display:inline-flex;align-items:center;gap:5px}
+.specs svg{color:var(--gold-2)}
+
+/* menu */
+#menu{background:#fff;border-block:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;margin:0;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;font-family:'Tajawal',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink-2);background:#fff;border:1.5px solid var(--line);padding:9px 16px;border-radius:999px;cursor:pointer;transition:.2s}
-.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.tab{flex:0 0 auto;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--ink-2);background:#fff;border:1px solid var(--line);padding:9px 15px;border-radius:999px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
 .menu-grid{display:grid;gap:14px}
-.cat-title{display:none}
-.menu-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 8px;box-shadow:0 2px 10px rgba(30,20,16,.04)}
-.menu-card h3{font-family:'Tajawal',sans-serif;font-size:17px;font-weight:700;color:var(--gold-2);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.menu-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 6px;box-shadow:var(--shadow)}
+.menu-card h3{font-size:15px;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:8px}
 .menu-card h3::after{content:"";flex:1;height:1px;background:var(--line)}
-.item{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px dashed #EFE3D3}
+.menu-card h3::before{content:"";width:3px;height:15px;border-radius:2px;background:var(--gold)}
+.item{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:0}
-.item-name{font-weight:700;font-size:15.5px}
-.item-desc{color:var(--muted);font-size:12.5px;line-height:1.4;display:block;font-weight:400;margin-top:1px}
-.leader{flex:1;border-bottom:1px dotted #D8C6B0;transform:translateY(-3px)}
-.price{font-weight:700;color:var(--ink);white-space:nowrap;font-size:15px}
+.item-name{font-weight:700;font-size:15.5px;color:var(--ink)}
+.item-desc{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:1px;line-height:1.4}
+.leader{flex:1;border-bottom:1px dotted #CBD5E4;transform:translateY(-3px)}
+.price{font-weight:700;color:var(--gold-2);white-space:nowrap;font-size:15.5px}
 .price span{font-size:11px;color:var(--muted);font-weight:400}
-.menu-note{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+.menu-note{color:var(--muted);font-size:12.5px;margin-top:16px;text-align:center}
 
-/* ---------- band ---------- */
-.band{position:relative;color:#fff;isolation:isolate;overflow:hidden;text-align:center}
-.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.band::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(24,15,10,.72)}
-.band .wrap{padding:52px 18px}
-.band h2{font-size:clamp(21px,5.6vw,30px);margin-bottom:10px}
-.band p{color:rgba(255,255,255,.85);font-size:15px;margin-bottom:20px}
+/* about + band */
+.about{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
+.about-img{border-radius:10px;overflow:hidden;background:#EAEFF7}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about p{color:var(--ink-2);font-size:15.5px;margin-top:10px}
+.band{background:var(--navy);color:#fff;position:relative;isolation:isolate;overflow:hidden}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.55) saturate(1.05)}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(265deg,rgba(11,23,41,.96),rgba(11,23,41,.78))}
+.band .wrap{padding:38px 20px}
+.band h2{font-size:clamp(21px,5.4vw,30px);margin-bottom:8px}
+.band p{color:rgba(255,255,255,.82);font-size:14.5px;margin-bottom:16px;max-width:46ch}
 
-/* ---------- gallery ---------- */
+/* gallery */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gal button{padding:0;border:0;background:#000;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;aspect-ratio:1/1}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.gal button:hover img{transform:scale(1.06)}
-.gal button:first-child{grid-column:span 2;aspect-ratio:16/10}
+.gal button{border:0;padding:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#EAEFF7;aspect-ratio:1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.03)}
 
-/* ---------- hours + location ---------- */
-.info{display:grid;gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 2px 10px rgba(30,20,16,.04)}
-.card h3{font-size:19px;margin-bottom:14px;display:flex;align-items:center;gap:9px}
-.card h3 svg{color:var(--gold)}
-.hours{width:100%;border-collapse:collapse;font-size:15px}
-.hours th,.hours td{padding:10px 0;border-bottom:1px dashed #EFE3D3;text-align:start;font-weight:400}
-.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
-.hours td{text-align:end;color:var(--ink-2);font-weight:700}
+/* hours + location */
+.info{display:grid;gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+.card h3{font-size:15.5px;color:var(--navy);display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.card h3 svg{color:var(--gold-2)}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:start;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+.hours td{color:var(--ink);font-weight:700;text-align:end}
 .hours tr.today th,.hours tr.today td{color:var(--gold-2)}
-.hours tr.today th::before{content:"• ";color:var(--gold)}
-.hint{font-size:13px;color:var(--muted);margin-top:12px}
-.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);margin-bottom:14px;background:#e9e1d6}
-.map iframe{display:block;width:100%;height:220px;border:0}
-.addr{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2);margin-bottom:16px}
-.addr svg{flex:0 0 auto;color:var(--gold);margin-top:3px}
+.hint{color:var(--muted);font-size:12.5px;margin-top:10px}
+.map{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:12px;background:#EAEFF7}
+.map iframe{width:100%;height:200px;border:0;display:block}
+.addr{display:flex;gap:8px;align-items:flex-start;color:var(--ink-2);font-size:14px;margin-bottom:12px}
+.addr svg{color:var(--gold-2);flex:0 0 auto;margin-top:3px}
 
-/* ---------- footer ---------- */
-.site-foot{background:var(--ink);color:rgba(251,245,236,.8);padding:40px 0 26px;margin-top:0}
-.foot-top{display:grid;gap:22px;margin-bottom:26px}
-.foot-brand{display:flex;align-items:center;gap:10px;color:var(--cream);font-family:'Lemonada',serif;font-size:18px}
-.foot-brand small{display:block;font-family:'Tajawal',sans-serif;font-size:11.5px;color:rgba(251,245,236,.6);font-weight:400}
-.foot-links{display:flex;flex-wrap:wrap;gap:10px}
-.foot-links a{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(251,245,236,.22);border-radius:999px;padding:8px 14px;font-size:13.5px;transition:.2s}
-.foot-links a:hover{border-color:var(--gold);color:#fff}
-.foot-bottom{border-top:1px solid rgba(251,245,236,.14);padding-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-size:12.5px;color:rgba(251,245,236,.55)}
-.foot-bottom a{color:var(--gold-soft)}
+/* footer */
+.site-foot{background:var(--navy);color:rgba(255,255,255,.74);padding:32px 0 0}
+.foot-top{display:grid;gap:20px}
+.foot-brand{display:flex;align-items:center;gap:9px;color:#fff;font-size:17px;font-weight:700}
+.foot-brand small{display:block;font-size:11px;color:rgba(255,255,255,.6);font-weight:400}
+.foot-brand svg path{stroke:var(--gold)}
+.foot-info{display:grid;gap:9px;margin-top:14px;font-size:13.5px}
+.foot-info div{display:flex;gap:8px;align-items:flex-start;line-height:1.55}
+.foot-info svg{color:var(--gold);flex:0 0 auto;margin-top:4px}
+.foot-info a{color:rgba(255,255,255,.86)}
+.foot-links{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px}
+.foot-links a{color:rgba(255,255,255,.74);display:inline-flex;align-items:center;gap:6px}
+.foot-links a:hover{color:var(--gold)}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding:14px 0 70px;font-size:12px;color:rgba(255,255,255,.5)}
+.foot-bottom a{color:var(--gold)}
 
-/* ---------- floating whatsapp ---------- */
-.fab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:#1FA855;color:#fff;padding:13px 18px;border-radius:999px;font-weight:700;font-size:15px;box-shadow:0 10px 26px rgba(31,168,85,.4);transition:transform .18s}
-.fab:hover{transform:translateY(-2px)}
-.fab svg{flex:0 0 auto}
-
-/* ---------- lightbox ---------- */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(16,10,7,.94);display:none;align-items:center;justify-content:center;padding:16px}
+/* floating action + lightbox */
+.fab{position:fixed;inset-inline-start:auto;inset-inline-end:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#1A2233;padding:12px 16px;border-radius:10px;font-weight:700;font-size:14px;box-shadow:0 10px 24px rgba(9,20,38,.24);opacity:0;visibility:hidden;transition:opacity .2s}
+.fab.show{opacity:1;visibility:visible}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,16,29,.95);display:none;align-items:center;justify-content:center;padding:18px}
 .lb.open{display:flex}
-.lb img{max-width:100%;max-height:88svh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.lb-close{position:absolute;top:14px;inset-inline-end:14px;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb img{max-width:100%;max-height:86vh;border-radius:10px}
+.lb-close{position:absolute;top:14px;inset-inline-end:14px;background:rgba(255,255,255,.14);color:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:18px;cursor:pointer}
 
-/* ---------- reveal ---------- */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-/* ---------- tablet / desktop ---------- */
 @media (min-width:640px){
-  .features ul{grid-template-columns:repeat(3,1fr);gap:22px}
+  .book form{grid-template-columns:1fr 1fr 1fr auto;align-items:end}
+  .book .btn{grid-column:auto;width:auto}
+  .book-note{display:none}
+  .trust ul{grid-template-columns:repeat(4,1fr);gap:0}
+  .trust li{padding:0 14px;border-inline-start:1px solid rgba(255,255,255,.12)}
+  .trust li:first-child{border-inline-start:0;padding-inline-start:0}
+  .grid3{grid-template-columns:repeat(2,1fr)}
   .menu-grid{grid-template-columns:repeat(2,1fr)}
   .gal{grid-template-columns:repeat(3,1fr)}
-  .gal button:first-child{grid-column:span 2;aspect-ratio:2/1}
   .info{grid-template-columns:1fr 1fr}
-  .foot-top{grid-template-columns:1fr auto;align-items:center}
-  .hero-in{padding:120px 18px 64px;max-width:676px}
+  .about{grid-template-columns:1fr 1fr;align-items:center;padding:20px;gap:24px}
+  .foot-top{grid-template-columns:1.2fr 1fr auto;align-items:start}
 }
 @media (min-width:900px){
-  body{font-size:18px}
-  .brand{font-size:19px}
-  .head-cta{font-size:15px;padding:12px 20px}
-  .head-nav{display:flex}
-  .sec{padding:76px 0}
-  .about{grid-template-columns:1.05fr 1fr;gap:42px}
-  .hero{min-height:88svh}
-  .map iframe{height:260px}
-  .fab{inset-inline-start:auto;inset-inline-end:24px;bottom:24px}
+  body{font-size:17px}
+  .site-head{position:sticky;top:0}
+  .head-in{flex-wrap:nowrap;padding:0;height:74px}
+  .brand{font-size:18px}
+  .head-nav{order:2;flex:0 1 auto;display:flex;gap:26px;margin-inline-start:auto;border-top:0;padding:0;font-size:14.5px;color:rgba(255,255,255,.8)}
+  .head-cta{order:3;margin-inline-start:18px;font-size:14px;padding:10px 18px}
+  .hero-in{padding:96px 20px 150px}
+  .hero h1{font-size:clamp(34px,3.6vw,54px)}
+  .grid3{grid-template-columns:repeat(3,1fr);gap:18px}
+  .sec{padding:56px 0}
+  .menu-grid{gap:18px}
+  .map iframe{height:240px}
+  .foot-bottom{padding-bottom:24px}
 }
-/* ---------- calm pass: softer palette, quieter type, less movement ---------- */
-:root{
-  --ink:#2A2521; --ink-2:#4A4239; --cream:#F8F4ED; --cream-2:#F1EBE1;
-  --gold:#A98A63; --gold-2:#8C7152; --gold-soft:#CBB69B; --muted:#7C7368;
-  --line:#E3DCD1; --shadow:none; --r:10px;
-}
-html{scroll-behavior:auto}
-body{font-size:16.5px;line-height:1.8}
-h1,h2,h3{font-family:'Tajawal',system-ui,sans-serif;font-weight:700;line-height:1.6}
-.brand,.foot-brand{font-family:'Tajawal',sans-serif;font-weight:700}
-.site-head{background:rgba(248,244,237,.92);transition:none}
-.site-head.stuck{box-shadow:none}
-.btn,.tab,.gal img,.fab,.foot-links a,.skip{transition:none}
-.btn:active,.fab:hover{transform:none}
-.btn{border-radius:8px;font-weight:500;box-shadow:none}
-.btn-wa{background:#3C6B53}
-.btn-wa:hover{background:#335C47}
-.btn-gold{background:#A98A63}
-.btn-gold:hover{background:#8C7152}
-.btn-ghost{border-color:rgba(255,255,255,.5)}
-.head-cta{background:none;color:var(--ink);border:1px solid var(--line)}
-.head-cta:hover{background:none;border-color:var(--ink-2)}
-.hero{min-height:74svh}
-.hero::after{background:linear-gradient(180deg,rgba(30,26,22,.58) 0%,rgba(30,26,22,.5) 45%,rgba(30,26,22,.86) 100%)}
-.hero h1{font-size:clamp(23px,5.8vw,36px);margin-bottom:18px}
-.hero p{font-size:clamp(14.5px,4vw,16.5px);color:rgba(255,255,255,.86)}
-.eyebrow{background:none;border:0;padding:0;font-size:12.5px;letter-spacing:.3px;color:rgba(255,255,255,.8);margin-bottom:14px}
-.dot{box-shadow:none}
-.features{background:var(--cream-2);color:var(--ink-2);border-block:1px solid var(--line);padding:30px 0}
-.features strong{font-size:15px;color:var(--ink)}
-.features span{color:var(--muted);font-size:13px}
-.features svg{color:var(--gold-2);opacity:.85}
-.sec{padding:64px 0}
-.sec-head{margin-bottom:34px}
-.sec-head h2{font-size:clamp(20px,5.2vw,27px);margin-bottom:10px}
-.kicker{letter-spacing:.4px;font-size:12px;font-weight:400;color:var(--muted);margin-bottom:10px}
-.about h2{font-size:clamp(19px,5vw,26px)}
-.about-img{border-radius:8px;box-shadow:none}
-.tabs{gap:16px;margin:0 0 18px;padding:0 0 8px;border-bottom:1px solid var(--line)}
-.tab{background:none;border:0;border-radius:0;padding:6px 0;font-weight:400;color:var(--muted);font-size:14.5px}
-.tab[aria-pressed="true"]{background:none;border:0;color:var(--ink);font-weight:700;box-shadow:inset 0 -1.5px 0 var(--ink)}
-.menu-grid{gap:18px}
-.menu-card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:16px 0 4px}
-.menu-card h3{font-size:15.5px;color:var(--ink);margin-bottom:6px}
-.menu-card h3::after{display:none}
-.item{border-bottom:1px solid rgba(42,37,33,.07);padding:10px 0}
-.item-desc{font-size:12.5px;color:var(--muted)}
-.leader{border-bottom:0;background-image:none;border-bottom:1px dotted rgba(42,37,33,.2)}
-.band::after{background:rgba(30,26,22,.82)}
-.band h2{font-size:clamp(19px,5vw,25px)}
-.gal{gap:8px}
-.gal button{border-radius:6px}
-.gal button:hover img{transform:none}
-.card{border-radius:8px;box-shadow:none;background:#FCFAF6}
-.card h3{font-size:17px}
-.card h3 svg{color:var(--gold-2);opacity:.85}
-.hours th,.hours td{padding:9px 0;border-bottom:1px solid rgba(42,37,33,.08)}
-.hours tr.today th,.hours tr.today td{color:var(--ink)}
-.hours tr.today th::before{color:var(--gold-2)}
-.map{border-radius:6px}
-.site-foot{background:var(--cream-2);color:var(--ink-2);border-top:1px solid var(--line)}
-.foot-brand{color:var(--ink);font-size:17px}
-.foot-brand small{color:var(--muted)}
-.foot-links{gap:16px}
-.foot-links a{border:0;border-radius:0;padding:0;color:var(--muted);font-size:13.5px}
-.foot-links a svg{opacity:.75}
-.foot-links a:hover{border-color:var(--ink-2);color:var(--ink)}
-.foot-bottom{border-top-color:var(--line);color:var(--muted)}
-.foot-bottom a{color:var(--ink-2)}
-.fab{background:#3C6B53;box-shadow:none;border-radius:8px;padding:12px 16px}
-.lb img{border-radius:6px}
-.rv{opacity:1;transform:none;transition:none}
-/* ---------- premium pass: deep ground, metallic accent, loud headline ---------- */
-:root{
-  --ink:#F1E9DC; --ink-2:#D9CEBD;
-  --cream:#101C16; --cream-2:#0B1410;
-  --gold:#C89A57; --gold-2:#B0843F; --gold-soft:#E0BE86;
-  --muted:#9C9486;
-  --line:rgba(241,233,220,.16); --white:#fff;
-}
-body{background:var(--cream);color:var(--ink)}
-.site-head{background:rgba(16,28,22,.82);backdrop-filter:blur(10px)}
-.site-head.stuck{border-bottom-color:var(--line);box-shadow:none}
-.brand{color:var(--ink)}
-.brand small{color:var(--muted)}
-.head-nav{color:var(--ink-2)}
-.head-nav a:hover{border-bottom-color:var(--gold)}
-.head-cta{background:none;color:var(--ink);border:1px solid rgba(241,233,220,.3)}
-.head-cta:hover{border-color:var(--gold);color:var(--gold)}
-.hero{min-height:100svh;min-height:100dvh}
-.hero img{filter:saturate(1.05) contrast(1.08) brightness(.88)}
-.hero::after{background:linear-gradient(180deg,rgba(8,14,11,.6) 0%,rgba(8,14,11,.44) 30%,rgba(8,14,11,.78) 70%,rgba(10,17,13,.98) 100%)}
-.hero-in{padding:110px 18px 96px;max-width:640px}
-.hero h1{font-size:clamp(29px,7.8vw,52px);line-height:1.42;letter-spacing:-.2px;margin-bottom:18px}
-.hero p{font-size:clamp(14.5px,4vw,17px);color:rgba(241,233,220,.84);max-width:30ch;margin-bottom:24px}
-.eyebrow{color:var(--gold);letter-spacing:.7px;font-size:12.5px;margin-bottom:16px}
-.btn{border-radius:2px;padding:14px 22px;font-size:15px}
-.btn-gold{background:var(--gold);color:#14100C;font-weight:700}
-.btn-gold:hover{background:var(--gold-2)}
-.btn-ghost{border-color:rgba(241,233,220,.42);color:var(--ink)}
-.btn-wa{background:var(--gold);color:#14100C;font-weight:700}
-.btn.head-cta{background:none;border:1px solid rgba(241,233,220,.32);color:var(--ink);font-weight:400}
-.btn-wa:hover{background:var(--gold-2)}
-.btn-ghost:hover{background:rgba(241,233,220,.08)}
-.status{color:rgba(241,233,220,.78);font-size:13.5px}
-.features{background:none;border-block:1px solid var(--line);color:var(--ink);padding:34px 0}
-.features strong{color:var(--ink);font-size:15.5px}
-.features span{color:var(--muted);font-size:13px}
-.features svg{color:var(--gold);opacity:1}
-.sec{padding:78px 0}
-.sec-head{margin-bottom:40px}
-.sec-head h2{font-size:clamp(24px,6.2vw,34px);line-height:1.45;margin-bottom:12px;color:var(--ink)}
-.sec-head p{color:var(--muted);font-size:15px}
-.kicker{color:var(--gold);letter-spacing:1.6px;font-size:11.5px;font-weight:400;margin-bottom:12px}
-.about h2{font-size:clamp(23px,6vw,32px);color:var(--ink)}
-.about p{color:var(--ink-2);font-size:16px}
-.about-img{border-radius:2px;box-shadow:none}
-.about-img img{filter:saturate(1.02) contrast(1.04)}
-#menu{background:var(--cream-2);border-block:1px solid var(--line)}
-.tabs{gap:17px;margin:0 0 24px;padding:0 0 10px;border-bottom:1px solid var(--line)}
-.tab{color:var(--muted);font-size:14.5px;padding:6px 0}
-.tab[aria-pressed="true"]{color:var(--ink);font-weight:700;box-shadow:inset 0 -1.5px 0 var(--gold)}
-.menu-grid{gap:26px}
-.menu-card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:20px 0 6px}
-.menu-card h3{color:var(--gold);font-size:12.5px;letter-spacing:1.8px;font-weight:400;margin-bottom:10px;font-family:'Tajawal',sans-serif}
-.item{padding:15px 0;border-bottom:1px solid rgba(241,233,220,.1)}
-.item-name{font-size:18px;font-weight:700;color:var(--ink)}
-.item-desc{color:var(--muted);font-size:13px;margin-top:2px}
-.leader{border-bottom:0;background-image:none;border-bottom:1px dotted rgba(241,233,220,.24);transform:translateY(-5px)}
-.price{color:var(--gold-soft);font-size:17px;font-weight:700}
-.price span{color:var(--muted);font-size:11px}
-.menu-note{color:var(--muted);font-size:13px;margin-top:24px}
-.band::after{background:rgba(8,14,11,.8)}
-.band h2{font-size:clamp(22px,5.6vw,30px)}
-.band p{color:rgba(241,233,220,.8)}
-.card{background:none;border:1px solid var(--line);border-radius:2px;padding:24px;box-shadow:none}
-.card h3{color:var(--ink);font-size:17px}
-.card h3 svg{color:var(--gold);opacity:1}
-.hours th,.hours td{border-bottom:1px solid rgba(241,233,220,.1);padding:11px 0;color:var(--ink-2)}
-.hours td{color:var(--ink)}
-.hours tr.today th,.hours tr.today td{color:var(--gold)}
-.hours tr.today th::before{color:var(--gold)}
-.hint{color:var(--muted)}
-.map{border-color:var(--line);border-radius:2px;background:#0d1712}
-.addr{color:var(--ink-2);font-size:14.5px}
-.addr svg{color:var(--gold)}
-.btn-outline{background:none;border:1px solid var(--line);color:var(--ink)}
-.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-.gal{gap:10px}
-.gal button{border-radius:2px}
-.gal img{filter:saturate(1.03) contrast(1.04)}
-.site-foot{background:var(--cream-2);border-top:1px solid var(--line);color:var(--muted)}
-.foot-brand{color:var(--ink)}
-.foot-brand small{color:var(--muted)}
-.foot-links a{color:var(--muted)}
-.foot-links a:hover{color:var(--gold)}
-.foot-bottom{border-top-color:var(--line);color:var(--muted)}
-.foot-bottom a{color:var(--gold)}
-.fab{background:var(--gold);color:#14100C;border-radius:2px;opacity:0;visibility:hidden}
-.fab.show{opacity:1;visibility:visible}
-.lb{background:rgba(8,14,11,.97)}
+
 </style>
 </head>
 <body>
@@ -371,67 +238,108 @@ body{background:var(--cream);color:var(--ink)}
 
 <header class="site-head" id="top">
   <div class="wrap head-in">
-    <a class="brand" href="#top" aria-label="قهوة الناصية - الرئيسية">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#C89A57" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#C89A57" stroke-width="1.7"/><path d="M7 3.5c.6.8.6 1.6 0 2.4M10.5 3.5c.6.8.6 1.6 0 2.4" stroke="#C89A57" stroke-width="1.7" stroke-linecap="round"/></svg>
-      <span>قهوة الناصية<small>كافيه ومطعم</small></span>
-    </a>
+    <a class="brand" href="#top" aria-label="قهوة الناصية - الرئيسية"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="currentColor" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="currentColor" stroke-width="1.7"/></svg><span>قهوة الناصية<small>كافيه ومطعم · الزقازيق</small></span></a>
     <nav class="head-nav" aria-label="روابط الصفحة">
       <a href="#menu">المنيو</a>
+      <a href="#highlights">الأكثر طلباً</a>
+      <a href="#about">عن المكان</a>
       <a href="#gallery">صور المكان</a>
-      <a href="#hours">أوقات العمل</a>
-      <a href="#location">الموقع</a>
+      <a href="#hours">المواعيد</a>
+      <a href="#contact">تواصل</a>
     </nav>
-    <a class="btn btn-wa head-cta" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
-      اطلب على واتساب
-    </a>
+    <a class="btn btn-gold head-cta" href="#book">احجز طرابيزة</a>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" aria-label="قهوة الناصية">
-    <img src="img-hero.webp" alt="باريستا بيصب لاتيه في كوب على كاونتر خشب" width="1600" height="895" fetchpriority="high">
+    <img src="img-atmosphere.webp" alt="كاونتر قهوة الناصية بلمبات معلقة وأرفف خشب" width="1200" height="800" fetchpriority="high">
     <div class="wrap hero-in">
-      <span class="eyebrow">الزقازيق · شارع المديرية</span>
+      <span class="eyebrow">كافيه ومطعم · شارع المديرية، الزقازيق</span>
       <h1>قهوة على أصولها،<br>وقعدة تتعزّم عليها</h1>
       <p>بنحمّص البن عندنا كل يوم، والفطار بلدي على أصوله. اقعد براحتك، واطلب من مكانك.</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>
-      </div>
+      <div class="gold-rule"></div>
       <div class="status" id="status" aria-live="polite"><span class="dot"></span><span id="status-text">جاري التحقق من المواعيد…</span></div>
     </div>
   </section>
 
-  <div class="features">
-    <div class="wrap">
-      <ul>
-        <li>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="currentColor" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="currentColor" stroke-width="1.7"/></svg>
-          <div><strong>قهوة طازة كل يوم</strong><span>بنحمّص ونطحن في المحل، مش بنخزّن</span></div>
-        </li>
-        <li>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14h16M6 14a6 6 0 0 1 12 0M5 18h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 4v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          <div><strong>فطار بلدي</strong><span>فول وطعمية وبيض، من ٩ الصبح</span></div>
-        </li>
-        <li>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9a15 15 0 0 1 18 0M6.5 12.5a10 10 0 0 1 11 0M10 16a5 5 0 0 1 4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg>
-          <div><strong>واي فاي وشتغل براحتك</strong><span>نت سريع وفيشات في كل طرابيزة</span></div>
-        </li>
-      </ul>
-    </div>
-  </div>
-
-  <section class="sec" id="about">
-    <div class="wrap about">
-      <div class="about-img rv">
-        <img src="img-atmosphere.webp" alt="كاونتر قهوة الناصية بلمبات معلقة وأرفف خشب" loading="lazy" width="1200" height="800">
+  <section class="book" id="book" aria-label="احجز طرابيزة">
+    <form id="book-form">
+      <div class="field">
+        <label for="bk-people">عدد الأفراد</label>
+        <select id="bk-people"><option>١</option><option>٢</option><option>٣</option><option>٤</option><option>٥</option><option>٦</option><option>٧</option><option>٨</option><option>أكتر من ٨</option></select>
       </div>
-      <div class="rv">
-        <span class="kicker">عن المكان</span>
-        <h2>مكان صغير ودفي، وطعمه مش بيتنسي</h2>
-        <p>بدأنا الناصية بحلم بسيط: إن أهل الحي يكون ليهم مكان يشربوا فيه قهوة محترمة بسعر معقول، ويقعدوا فيه من غير ما يحسوا إنهم مستعجلين.</p>
-        <p>عندنا طرابيزات جوه وبرّا، وقهوة إسبرسو على مكنة إيطالي، وحلويات بنعملها كل يوم في المطبخ.</p>
+      <div class="field">
+        <label for="bk-day">اليوم</label>
+        <select id="bk-day"><option>النهارده</option><option>بكره</option><option>بعد بكره</option></select>
+      </div>
+      <div class="field">
+        <label for="bk-time">الوقت</label>
+        <select id="bk-time"><option>٩:٠٠ ص</option><option>١٠:٠٠ ص</option><option>١١:٠٠ ص</option><option>١٢:٠٠ م</option><option>١:٠٠ م</option><option>٢:٠٠ م</option><option>٣:٠٠ م</option><option>٤:٠٠ م</option><option>٥:٠٠ م</option><option>٦:٠٠ م</option><option>٧:٠٠ م</option><option>٨:٠٠ م</option><option>٩:٠٠ م</option><option>١٠:٠٠ م</option><option>١١:٠٠ م</option></select>
+      </div>
+      <button class="btn btn-gold" type="submit"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg> احجز على واتساب</button>
+      <p class="book-note">الحجز بيتبعت على واتساب، وبنأكدلك في أقل من ١٠ دقايق.</p>
+    </form>
+  </section>
+
+  <section class="trust" aria-label="ليه الناصية">
+    <div class="wrap">
+      <ul><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="currentColor" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="currentColor" stroke-width="1.7"/></svg><div><strong>قهوة محمّصة عندنا</strong><span>بنحمّص ونطحن في المحل</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14h16M6 14a6 6 0 0 1 12 0M5 18h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 4v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><strong>فطار بلدي</strong><span>من ٩ الصبح كل يوم</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9a15 15 0 0 1 18 0M6.5 12.5a10 10 0 0 1 11 0M10 16a5 5 0 0 1 4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.4" fill="currentColor"/></svg><div><strong>واي فاي سريع</strong><span>وفيشات على كل طرابيزة</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="17" r="2.4" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="17" r="2.4" stroke="currentColor" stroke-width="1.7"/><path d="M8.4 17h7.2M14 6h2l2 8.6M14 6v5H9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><strong>توصيل للحي</strong><span>خلال ٢٥ دقيقة</span></div></li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="highlights">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t">
+          <span class="kicker">الأكثر طلباً</span>
+          <h2>حاجات الناس بترجع عشانها</h2>
+        </div>
+        <a class="pill" href="#menu">شوف المنيو كامل</a>
+      </div>
+      <div class="grid3">
+        <article class="card-p rv">
+          <div class="card-media">
+            <img src="img-2.webp" alt="لاتيه" loading="lazy" width="900" height="675">
+            <span class="badge">الأكثر طلباً</span>
+            <button class="heart" type="button" aria-pressed="false" aria-label="احفظ لاتيه"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.3-7-9.2A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.8C19 15.7 12 20 12 20Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+            <span class="pin"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/></svg> الزقازيق</span>
+          </div>
+          <div class="card-body">
+            <h3>لاتيه</h3>
+            <p class="desc">إسبريسو وحليب مبخّر</p>
+            <p class="price">55 <span>ج.م</span></p>
+            <div class="specs"><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h10l-1.2 6.2a4 4 0 0 1-7.6 0L7 3Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>كوب ٢٥٠ مل</span><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>٣ دقايق</span></div>
+          </div>
+        </article>
+        <article class="card-p rv">
+          <div class="card-media">
+            <img src="img-4.webp" alt="تشيز كيك" loading="lazy" width="900" height="675">
+            <span class="badge">بيتي</span>
+            <button class="heart" type="button" aria-pressed="false" aria-label="احفظ تشيز كيك"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.3-7-9.2A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.8C19 15.7 12 20 12 20Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+            <span class="pin"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/></svg> الزقازيق</span>
+          </div>
+          <div class="card-body">
+            <h3>تشيز كيك</h3>
+            <p class="desc">كريمي على بسكويت</p>
+            <p class="price">55 <span>ج.م</span></p>
+            <div class="specs"><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h10l-1.2 6.2a4 4 0 0 1-7.6 0L7 3Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>قطعة</span><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>جاهز للتقديم</span></div>
+          </div>
+        </article>
+        <article class="card-p rv">
+          <div class="card-media">
+            <img src="img-5.webp" alt="عصير برتقال" loading="lazy" width="900" height="675">
+            <span class="badge">جديد</span>
+            <button class="heart" type="button" aria-pressed="false" aria-label="احفظ عصير برتقال"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.3-7-9.2A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.8C19 15.7 12 20 12 20Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+            <span class="pin"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/></svg> الزقازيق</span>
+          </div>
+          <div class="card-body">
+            <h3>عصير برتقال</h3>
+            <p class="desc">معصور طازة كل يوم</p>
+            <p class="price">40 <span>ج.م</span></p>
+            <div class="specs"><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h10l-1.2 6.2a4 4 0 0 1-7.6 0L7 3Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>كوب ٣٠٠ مل</span><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>٥ دقايق</span></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -439,9 +347,11 @@ body{background:var(--cream);color:var(--ink)}
   <section class="sec" id="menu">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="kicker">المنيو</span>
-        <h2>اختار اللي يعجبك</h2>
-        <p>كل الأسعار بالجنيه المصري، وشاملة الضريبة.</p>
+        <div class="t">
+          <span class="kicker">المنيو</span>
+          <h2>اختار اللي يعجبك</h2>
+          <p>كل الأسعار بالجنيه المصري، وشاملة الضريبة.</p>
+        </div>
       </div>
       <div class="tabs rv" role="group" aria-label="أقسام المنيو">
         <button class="tab" aria-pressed="true" data-cat="all">كل حاجة</button>
@@ -505,9 +415,22 @@ body{background:var(--cream);color:var(--ink)}
           <div class="item"><div><span class="item-name">كيكة شوكولاتة</span></div><span class="leader"></span><span class="price">50 <span>ج.م</span></span></div>
           <div class="item"><div><span class="item-name">وافل</span><span class="item-desc">شوكولاتة أو نوتيلا</span></div><span class="leader"></span><span class="price">60 <span>ج.م</span></span></div>
         </div>
-
-      </div>
+</div>
       <p class="menu-note">في حاجة مش في المنيو؟ كلمنا على واتساب وإحنا نظبطها.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="about rv">
+        <div class="about-img"><img src="img-hero.webp" alt="باريستا بيصب لاتيه في كوب على كاونتر خشب" loading="lazy" width="1600" height="895"></div>
+        <div>
+          <span class="kicker">عن المكان</span>
+          <h2>مكان صغير ودفي، وطعمه مش بيتنسي</h2>
+          <p>بدأنا الناصية بحلم بسيط: إن أهل الحي يكون ليهم مكان يشربوا فيه قهوة محترمة بسعر معقول، ويقعدوا فيه من غير ما يحسوا إنهم مستعجلين.</p>
+          <p>عندنا طرابيزات جوه وبرّا، وقهوة إسبرسو على مكنة إيطالي، وحلويات بنعملها كل يوم في المطبخ.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -516,16 +439,17 @@ body{background:var(--cream);color:var(--ink)}
     <div class="wrap">
       <h2>عندك مناسبة أو عايز تحجز طرابيزة؟</h2>
       <p>بناخد حجوزات للعزايم وأعياد الميلاد، ونجهزلك بوفيه صغير على قد المكان.</p>
-      <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">كلمنا على واتساب</a>
+      <a class="btn btn-gold" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg> كلمنا على واتساب</a>
     </div>
   </section>
 
   <section class="sec" id="gallery">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="kicker">صور المكان</span>
-        <h2>شوف الناصية من جوه</h2>
-        <p>دوس على أي صورة تكبر.</p>
+        <div class="t">
+          <span class="kicker">صور المكان</span>
+          <h2>شوف الناصية من جوه</h2>
+        </div>
       </div>
       <div class="gal rv" id="gal">
         <button type="button" data-full="img-1.webp" aria-label="افتح صورة: طرابيزة جانب الشباك"><img src="img-1.webp" alt="طرابيزة صغيرة جانب الشباك وفناجين قهوة" loading="lazy" width="900" height="900"></button>
@@ -538,7 +462,7 @@ body{background:var(--cream);color:var(--ink)}
     </div>
   </section>
 
-  <section class="sec" id="hours" style="padding-top:0">
+  <section class="sec" id="hours">
     <div class="wrap info">
       <div class="card rv">
         <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> أوقات العمل</h3>
@@ -565,7 +489,7 @@ body{background:var(--cream);color:var(--ink)}
   </section>
 </main>
 
-<footer class="site-foot">
+<footer class="site-foot" id="contact">
   <div class="wrap">
     <div class="foot-top">
       <div>
@@ -573,7 +497,11 @@ body{background:var(--cream);color:var(--ink)}
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h11v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z" stroke="#C89A57" stroke-width="1.7"/><path d="M15 9h2.2a2.8 2.8 0 0 1 0 5.6H15" stroke="#C89A57" stroke-width="1.7"/></svg>
           <span>قهوة الناصية<small>كافيه ومطعم · الزقازيق</small></span>
         </div>
-        <p style="margin-top:12px;font-size:14px"><a href="tel:+201000000000" dir="ltr" style="display:inline-block">010 0000 0000</a></p>
+        <div class="foot-info">
+          <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg><span>شارع المديرية، أمام مسجد الشرقية، الزقازيق، الشرقية</span></div>
+          <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>السبت – الخميس من ٩ الصبح لـ ١٢ بالليل، والجمعة من ١ الضهر</span></div>
+          <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><a href="tel:+201000000000" dir="ltr">010 0000 0000</a></div>
+        </div>
       </div>
       <nav class="foot-links" aria-label="حسابات السوشيال ميديا">
         <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="فيسبوك">
@@ -597,10 +525,7 @@ body{background:var(--cream);color:var(--ink)}
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener" aria-label="اطلب على واتساب">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
-  اطلب
-</a>
+<a class="fab" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener" aria-label="اطلب على واتساب"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.48 2 12.04 2Zm5.76 14.05c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.5-3.94-4.64-4.13-.14-.19-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.47.23.55.78 1.9.85 2.04.07.14.11.3.02.49-.09.19-.14.3-.28.47l-.42.49c-.14.14-.29.3-.12.58.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.82.89-1.1.19-.28.38-.23.63-.14.26.09 1.62.76 1.9.9.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg> اطلب</a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="صورة كبيرة">
   <button class="lb-close" id="lb-close" aria-label="اقفل الصورة">✕</button>
@@ -711,8 +636,27 @@ body{background:var(--cream);color:var(--ink)}
     var days = (row.getAttribute('data-days') || '').split(',');
     if(days.indexOf(String(now.day)) > -1) row.classList.add('today');
   });
+
+  /* booking panel -> whatsapp */
+  var bf = document.getElementById('book-form');
+  if(bf){
+    bf.addEventListener('submit', function(e){
+      e.preventDefault();
+      var ppl = document.getElementById('bk-people').value;
+      var day = document.getElementById('bk-day').value;
+      var tim = document.getElementById('bk-time').value;
+      var msg = 'السلام عليكم، عايز أحجز طرابيزة في قهوة الناصية.\nعدد الأفراد: ' + ppl + '\nاليوم: ' + day + '\nالوقت: ' + tim;
+      window.open('https://wa.me/201000000000?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  }
+
+  /* save heart */
+  document.querySelectorAll('.heart').forEach(function(h){
+    h.addEventListener('click', function(){
+      h.setAttribute('aria-pressed', h.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    });
+  });
 })();
 </script>
 </body>
 </html>
-
